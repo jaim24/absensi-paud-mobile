@@ -1,0 +1,29 @@
+name: absensi_paud
+description: Aplikasi Absensi Guru PAUD Damhil dengan Geo-fencing.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Library Tambahan
+  geolocator: ^12.0.0
+  intl: ^0.18.1
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.2.0
+  table_calendar: ^3.0.9      # Untuk tampilan kalender
+  fl_chart: ^0.66.0           # Untuk grafik statistik
+  http: ^1.1.0                # Untuk koneksi API Laravel
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
