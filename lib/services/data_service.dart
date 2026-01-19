@@ -12,7 +12,7 @@ class AttendanceRecord {
 
   AttendanceRecord({
     required this.date,
-    required this.time, 
+    required this.time,
     required this.type,
     this.isLate = false,
     this.latitude,
@@ -20,22 +20,23 @@ class AttendanceRecord {
   });
 
   Map<String, dynamic> toMap() => {
-    'date': date,
-    'time': time,
-    'type': type,
-    'isLate': isLate,
-    'latitude': latitude,
-    'longitude': longitude,
-  };
+        'date': date,
+        'time': time,
+        'type': type,
+        'isLate': isLate,
+        'latitude': latitude,
+        'longitude': longitude,
+      };
 
-  factory AttendanceRecord.fromMap(Map<String, dynamic> map) => AttendanceRecord(
-    date: map['date'],
-    time: map['time'],
-    type: map['type'],
-    isLate: map['isLate'] ?? false,
-    latitude: map['latitude'],
-    longitude: map['longitude'],
-  );
+  factory AttendanceRecord.fromMap(Map<String, dynamic> map) =>
+      AttendanceRecord(
+        date: map['date'],
+        time: map['time'],
+        type: map['type'],
+        isLate: map['isLate'] ?? false,
+        latitude: map['latitude'],
+        longitude: map['longitude'],
+      );
 }
 
 // ===== MODEL IZIN/SAKIT =====
@@ -55,20 +56,20 @@ class LeaveRecord {
   });
 
   Map<String, dynamic> toMap() => {
-    'id': id,
-    'date': date,
-    'type': type,
-    'reason': reason,
-    'status': status,
-  };
+        'id': id,
+        'date': date,
+        'type': type,
+        'reason': reason,
+        'status': status,
+      };
 
   factory LeaveRecord.fromMap(Map<String, dynamic> map) => LeaveRecord(
-    id: map['id'],
-    date: map['date'],
-    type: map['type'],
-    reason: map['reason'],
-    status: map['status'] ?? 'Pending',
-  );
+        id: map['id'],
+        date: map['date'],
+        type: map['type'],
+        reason: map['reason'],
+        status: map['status'] ?? 'Pending',
+      );
 }
 
 // ===== MODEL PROFIL GURU =====
@@ -88,29 +89,29 @@ class TeacherProfile {
   });
 
   Map<String, dynamic> toMap() => {
-    'nip': nip,
-    'name': name,
-    'position': position,
-    'phone': phone,
-    'email': email,
-  };
+        'nip': nip,
+        'name': name,
+        'position': position,
+        'phone': phone,
+        'email': email,
+      };
 
   factory TeacherProfile.fromMap(Map<String, dynamic> map) => TeacherProfile(
-    nip: map['nip'] ?? '',
-    name: map['name'] ?? '',
-    position: map['position'] ?? '',
-    phone: map['phone'] ?? '',
-    email: map['email'] ?? '',
-  );
+        nip: map['nip'] ?? '',
+        name: map['name'] ?? '',
+        position: map['position'] ?? '',
+        phone: map['phone'] ?? '',
+        email: map['email'] ?? '',
+      );
 
   // Data dummy default
   factory TeacherProfile.dummy() => TeacherProfile(
-    nip: '19800101 202301 1 001',
-    name: 'Budi Santoso, S.Pd',
-    position: 'Guru Kelas A1',
-    phone: '081234567890',
-    email: 'budi.santoso@pauddamhil.sch.id',
-  );
+        nip: '19800101 202301 1 001',
+        name: 'Budi Santoso, S.Pd',
+        position: 'Guru Kelas A1',
+        phone: '081234567890',
+        email: 'budi.santoso@sekolah.sch.id',
+      );
 }
 
 // ===== DATA SERVICE =====
@@ -132,13 +133,17 @@ class DataService {
   Future<List<AttendanceRecord>> getHistory() async {
     final prefs = await SharedPreferences.getInstance();
     List<String> history = prefs.getStringList(keyHistory) ?? [];
-    return history.map((e) => AttendanceRecord.fromMap(jsonDecode(e))).toList().reversed.toList();
+    return history
+        .map((e) => AttendanceRecord.fromMap(jsonDecode(e)))
+        .toList()
+        .reversed
+        .toList();
   }
 
   Future<Map<DateTime, List<AttendanceRecord>>> getAttendanceByDate() async {
     final history = await getHistory();
     Map<DateTime, List<AttendanceRecord>> result = {};
-    
+
     for (var record in history) {
       // Parse date string ke DateTime (format: "Senin, 1 Januari 2026")
       try {
@@ -197,7 +202,11 @@ class DataService {
   Future<List<LeaveRecord>> getLeaveRecords() async {
     final prefs = await SharedPreferences.getInstance();
     List<String> leaves = prefs.getStringList(keyLeaves) ?? [];
-    return leaves.map((e) => LeaveRecord.fromMap(jsonDecode(e))).toList().reversed.toList();
+    return leaves
+        .map((e) => LeaveRecord.fromMap(jsonDecode(e)))
+        .toList()
+        .reversed
+        .toList();
   }
 
   // ===== PROFIL =====

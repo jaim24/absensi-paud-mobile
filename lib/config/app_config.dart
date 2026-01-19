@@ -7,6 +7,6 @@ class AppConfig {
   static const int timeoutSeconds = 30;
 
   // Nama aplikasi
-  static const String appName = 'Absensi PAUD Damhil';
+  static const String appName = 'Absensi Sekolah';
   static const String appVersion = '1.0.0';
 }

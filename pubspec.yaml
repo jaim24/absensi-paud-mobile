@@ -1,5 +1,5 @@
 name: absensi_paud
-description: Aplikasi Absensi Guru PAUD Damhil dengan Geo-fencing.
+description: Aplikasi Absensi Guru dengan Geo-fencing dan Selfie.
 publish_to: 'none'
 version: 1.0.0+1
 

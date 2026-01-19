@@ -1,6 +1,6 @@
-# Absensi PAUD Damhil (Mobile App)
+# Absensi Sekolah (Mobile App)
 
-Aplikasi absensi mobile untuk guru PAUD Damhil, dibangun dengan **Flutter**. Aplikasi ini terintegrasi dengan backend **Laravel** untuk manajemen data guru dan absensi secara real-time.
+Aplikasi absensi mobile untuk guru sekolah, dibangun dengan **Flutter**. Aplikasi ini terintegrasi dengan backend **Laravel** untuk manajemen data guru dan absensi secara real-time.
 
 ## 📱 Fitur Utama
 
@@ -26,8 +26,8 @@ Aplikasi absensi mobile untuk guru PAUD Damhil, dibangun dengan **Flutter**. Apl
 1. **Clone Repository**
 
    ```bash
-   git clone https://github.com/username/absensi-paud-flutter.git
-   cd absensi-paud-flutter
+   git clone https://github.com/username/absensi-sekolah-flutter.git
+   cd absensi-sekolah-flutter
    ```
 
 2. **Install Dependencies**
@@ -60,4 +60,4 @@ lib/
 ```
 
 ---
-Dibuat untuk PAUD Damhil.
+Dibuat dengan ❤️ menggunakan Flutter.

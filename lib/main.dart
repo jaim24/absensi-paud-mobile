@@ -5,7 +5,7 @@ import 'screens/login_screen.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await initializeDateFormatting('id_ID', null); // Setup Format Tanggal Indo
-  
+
   runApp(AbsensiApp());
 }
 
@@ -14,7 +14,7 @@ class AbsensiApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Absensi PAUD Damhil',
+      title: 'Absensi Sekolah',
       theme: ThemeData(
         primarySwatch: Colors.teal,
         scaffoldBackgroundColor: Colors.grey[50], // Background agak abu lembut

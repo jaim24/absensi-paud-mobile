@@ -6,6 +6,7 @@ import 'package:image_picker/image_picker.dart'; // Tambahan untuk kamera
 import '../services/location_service.dart';
 import '../services/data_service.dart';
 import '../services/api_service.dart';
+import '../config/app_config.dart';
 import 'history_screen.dart';
 import 'profile_screen.dart';
 import 'calendar_screen.dart';
@@ -212,7 +213,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
       backgroundColor: Colors.grey[100],
       drawer: _buildDrawer(),
       appBar: AppBar(
-        title: Text("PAUD Damhil",
+        title: Text(AppConfig.appName,
             style: GoogleFonts.poppins(fontWeight: FontWeight.bold)),
         backgroundColor: Colors.white,
         foregroundColor: Colors.teal,

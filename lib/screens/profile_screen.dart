@@ -31,7 +31,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
     return Scaffold(
       backgroundColor: Colors.grey[100],
       appBar: AppBar(
-        title: Text('Profil Saya', style: GoogleFonts.poppins(fontWeight: FontWeight.bold)),
+        title: Text('Profil Saya',
+            style: GoogleFonts.poppins(fontWeight: FontWeight.bold)),
         backgroundColor: Colors.white,
         foregroundColor: Colors.teal,
         elevation: 0,
@@ -64,7 +65,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           child: CircleAvatar(
                             radius: 50,
                             backgroundColor: Colors.white,
-                            child: Icon(Icons.person, size: 60, color: Colors.teal),
+                            child: Icon(Icons.person,
+                                size: 60, color: Colors.teal),
                           ),
                         ),
                         SizedBox(height: 16),
@@ -111,7 +113,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         _buildInfoCard(
                           icon: Icons.school_outlined,
                           label: 'Sekolah',
-                          value: 'PAUD Damhil',
+                          value: 'Nama Sekolah',
                         ),
                       ],
                     ),
